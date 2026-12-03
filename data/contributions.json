@@ -1,8 +1,8 @@
 {
  "user": "Xunaty",
- "total": 3098,
- "current": 53,
- "longest": 53,
+ "total": 3100,
+ "current": 54,
+ "longest": 54,
  "best": {
   "date": "2026-10-13",
   "level": 4,
@@ -1846,6 +1846,11 @@
   },
   {
    "date": "2026-12-02",
+   "level": 1,
+   "count": 2
+  },
+  {
+   "date": "2026-12-03",
    "level": 0,
    "count": 0
   }
