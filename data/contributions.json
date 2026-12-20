@@ -1,49 +1,14 @@
 {
  "user": "Xunaty",
- "total": 3344,
- "current": 70,
- "longest": 70,
+ "total": 3379,
+ "current": 72,
+ "longest": 72,
  "best": {
   "date": "2026-10-13",
   "level": 4,
   "count": 98
  },
  "days": [
-  {
-   "date": "2025-12-14",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-15",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-16",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-17",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-18",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-19",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-20",
-   "level": 0,
-   "count": 0
-  },
   {
    "date": "2025-12-21",
    "level": 0,
@@ -1861,8 +1826,13 @@
   },
   {
    "date": "2026-12-19",
-   "level": 0,
-   "count": 0
+   "level": 2,
+   "count": 31
+  },
+  {
+   "date": "2026-12-20",
+   "level": 1,
+   "count": 4
   }
  ]
 }
